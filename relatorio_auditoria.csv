@@ -1,0 +1,6 @@
+loja;cod_produto;descricao;saldo;custo;venda;dt_ult_mov;status
+Loja Centro;101;Arroz Branco 5kg;45;18.50;24.90;12/12/2026;OK
+Loja Centro;102;Feijão Carioca 1kg;0;6.20;8.50;10/12/2026;ATENCAO - SALDO NULO
+Loja Centro;103;Azeite Extra Virgem 500ml;12;34.00;29.90;11/12/2026;CRITICO - MARGEM NEGATIVA
+Loja Retiro;104;Café Torrado 500g;30;14.00;0.00;12/12/2026;CRITICO - PRECO ZERADO
+Loja Retiro;105;Leite Integral 1L;-4;3.80;5.20;07/12/2026;ATENCAO - SALDO NEGATIVO

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Relatório de Auditoria de Estoque e Preços</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 24px; background: #f8fafc; color: #1e293b; }
+  h1 { margin-bottom: 6px; }
+  p { color: #475569; margin-top: 0; }
+  table { width: 100%; border-collapse: collapse; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+  th, td { padding: 10px 12px; border: 1px solid #e2e8f0; text-align: left; font-size: 14px; }
+  th { background: #0f172a; color: #fff; }
+</style>
+</head>
+<body>
+  <h1>Auditoria de Estoque e Preços</h1>
+  <p>Gerado em: 12/12/2026 11:20</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Loja</th>
+        <th>Cód.</th>
+        <th>Produto</th>
+        <th>Saldo</th>
+        <th>Custo</th>
+        <th>Venda</th>
+        <th>Últ. Mov.</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+        <tr>
+            <td>Loja Centro</td>
+            <td>101</td>
+            <td>Arroz Branco 5kg</td>
+            <td>45</td>
+            <td>R$ 18.50</td>
+            <td>R$ 24.90</td>
+            <td>12/12/2026</td>
+            <td style="background:#def7ec; color:#03543f; font-weight:bold;">OK</td>
+        </tr>
+        
+        <tr>
+            <td>Loja Centro</td>
+            <td>102</td>
+            <td>Feijão Carioca 1kg</td>
+            <td>0</td>
+            <td>R$ 6.20</td>
+            <td>R$ 8.50</td>
+            <td>10/12/2026</td>
+            <td style="background:#fef3c7; color:#92400e; font-weight:bold;">ATENCAO - SALDO NULO</td>
+        </tr>
+        
+        <tr>
+            <td>Loja Centro</td>
+            <td>103</td>
+            <td>Azeite Extra Virgem 500ml</td>
+            <td>12</td>
+            <td>R$ 34.00</td>
+            <td>R$ 29.90</td>
+            <td>11/12/2026</td>
+            <td style="background:#fde8e8; color:#9b1c1c; font-weight:bold;">CRITICO - MARGEM NEGATIVA</td>
+        </tr>
+        
+        <tr>
+            <td>Loja Retiro</td>
+            <td>104</td>
+            <td>Café Torrado 500g</td>
+            <td>30</td>
+            <td>R$ 14.00</td>
+            <td>R$ 0.00</td>
+            <td>12/12/2026</td>
+            <td style="background:#fde8e8; color:#9b1c1c; font-weight:bold;">CRITICO - PRECO ZERADO</td>
+        </tr>
+        
+        <tr>
+            <td>Loja Retiro</td>
+            <td>105</td>
+            <td>Leite Integral 1L</td>
+            <td>-4</td>
+            <td>R$ 3.80</td>
+            <td>R$ 5.20</td>
+            <td>07/12/2026</td>
+            <td style="background:#fef3c7; color:#92400e; font-weight:bold;">ATENCAO - SALDO NEGATIVO</td>
+        </tr>
+        
+    </tbody>
+  </table>
+</body>
+</html>
