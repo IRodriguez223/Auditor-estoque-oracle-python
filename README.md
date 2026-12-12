@@ -18,7 +18,8 @@ Na operação diária de lojas e redes de supermercados, erros de cadastro ou mo
 
 ## Estrutura do Projeto
 
-* **`FreeSQL-demo.sql`:** Script Oracle SQL com criação das tabelas (`LOJAS`, `PRODUTOS`, `ESTOQUE_LOJA`), chaves primárias/estrangeiras, trava de integridade (`CHECK`), massa de dados de teste e consulta analítica com `INNER JOIN`, `NVL`, `TRUNC(SYSDATE)` e `CASE WHEN`.
+* **`schema_oracle.sql`:** Script Oracle SQL com criação das tabelas (`LOJAS`, `PRODUTOS`, `ESTOQUE_LOJA`), chaves primárias/estrangeiras, trava de integridade (`CHECK`).
+* **`auditoria_regras.sql`:** massa de dados de teste e consulta analítica com `INNER JOIN`, `NVL`, `TRUNC(SYSDATE)` e `CASE WHEN`.
 * **`auditor_estoque.py`:** Script Python que conecta ao Oracle via `oracledb` (com fallback automático para modo simulação caso não haja banco ativo configurado) e exporta os resultados para análise.
 * **`relatorio_auditoria.csv` / `relatorio_auditoria.html`:** Relatórios gerados automaticamente para conferência rápida em planilha ou navegador.
 
